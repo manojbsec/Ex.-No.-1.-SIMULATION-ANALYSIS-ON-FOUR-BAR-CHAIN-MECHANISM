@@ -34,8 +34,8 @@
 
 
 
-### Name:M JEEVAN
-### Register Number: 26019416
+### Name:Manoj B
+### Register Number: 26011811
 
 ## RESULT:
  ### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
